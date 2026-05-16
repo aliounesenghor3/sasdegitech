@@ -68,8 +68,6 @@ nav{background:#111;border-bottom:1px solid #c9a84c33;padding:0.85rem 1.5rem;dis
 .temo-amount{font-size:18px;font-weight:800;color:#c9a84c}
 .stars{color:#c9a84c;font-size:12px;margin-bottom:8px}
 
-
-
 /* ETAPES */
 .etapes{padding:4rem 0;background:#0e0e0e}
 .steps{display:flex;flex-direction:column;gap:16px;max-width:680px;margin:0 auto}
@@ -154,7 +152,7 @@ footer p{font-size:13px;color:#666;margin-top:4px}
 <!-- HERO -->
 <section class="hero">
   <div class="hero-badge">&#127466;&#127480; Pour les jeunes Sénégalais &amp; Africains ambitieux</div>
-  <h1>Génère des <em>revenus réels</em> depuis ton téléphone — sans quitter ta maison</h1>
+  <h1>Formez-vous, acquérez des connaissances utiles et générez des <em>revenus réels</em> depuis votre téléphone — sans quitter votre maison</h1>
   <p class="hero-sub">Des milliers de jeunes africains gagnent leur vie en ligne chaque jour. Rejoins le mouvement, forme-toi, et commence à générer dès ce mois-ci.</p>
   <div class="hero-motiv">
     "Tu n'as pas besoin d'un bureau, ni d'un diplôme coûteux, ni d'une famille riche. Tu as besoin d'un téléphone, d'une connexion internet, et de la volonté de changer ta vie. Le reste, on t'apprend."
@@ -167,7 +165,6 @@ footer p{font-size:13px;color:#666;margin-top:4px}
   </div>
   <div class="hero-btns">
     <a href="#quiz" class="btn-gold">&#128640; Je commence maintenant</a>
-
   </div>
 </section>
 
@@ -236,8 +233,6 @@ footer p{font-size:13px;color:#666;margin-top:4px}
     </div>
   </div>
 </section>
-
-
 
 <!-- COMMENT CA MARCHE -->
 <section class="etapes" id="etapes">
@@ -339,7 +334,6 @@ footer p{font-size:13px;color:#666;margin-top:4px}
 </footer>
 
 <script>
-/* ---- QUIZ ---- */
 const RESULTS={
   vendre:{icon:'🛒',domain:'Commerce & Dropshipping',desc:'Tu es fait(e) pour vendre en ligne ! On te forme au dropshipping et au e-commerce depuis ton téléphone.'},
   creer:{icon:'🎨',domain:'Création de Contenu',desc:'Ton talent créatif peut te rapporter de l\'argent. On t\'apprend à monétiser tes contenus sur TikTok, Instagram et YouTube.'},
@@ -383,8 +377,6 @@ function sendWA(){
   const msg=`Bonjour,\n\nJe m'appelle ${p} ${n}.\n\nJ'ai répondu au quiz sur votre site et voici mon profil :\n- Situation : ${sit[qAnswers[1]]||'non précisé'}\n- Domaine choisi : ${domain}\n- Disponibilité : ${temps[qAnswers[3]]||'non précisé'}\n\nPouvez-vous m'accompagner pour démarrer et générer des revenus depuis mon téléphone ?`;
   window.open('https://wa.me/221770417196?text='+encodeURIComponent(msg),'_blank');
 }
-
-renderFormations();
 </script>
 </body>
 </html>
